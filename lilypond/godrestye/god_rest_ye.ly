@@ -61,10 +61,14 @@ layout_instructions =
   \tempo 4 = 100
   \time 4/4
   
+  \partial 4
+  
+  s4
+  
   % "Intro A".
   \repeat volta 2
   {
-    s1 * 4  % << "s1 * 4" means an invisible blank space. Four times.
+    s1 * 3  % << "s1 * 3" means an invisible blank space. Three times.
     \alternative
     {
       { s1 } % 1st ending lasts 1 measure
@@ -87,8 +91,9 @@ melody = \relative c
   % VoiceOne ensures that note stems point up and pauses are placed topside.
   \voiceOne
   % Intro and two voltas.
-  s2. a'4 a e' e d c b a g a b c d
-  e2 e4 a,
+  a'4
+  a e' e d c b a g a b c d
+  e2. a,4
   e'2. e4
   
   % Main part.
@@ -109,8 +114,10 @@ base = \relative c
 {
   % VoiceOne ensures that note stems point down and pauses are placed bottomside.
   \voiceTwo
+  
+  s4
   % Intro and two voltas.
-  s1 a2 e a e a e
+  a2 e a e a e
   a s
   a2. s4
 
@@ -131,7 +138,7 @@ base = \relative c
 primerosNames = \chordmode
 {
   % Intro A, repeated.
-  a1:m/e a1:m/e a1:m/e a1:m/e a1:m/e a1:m/e
+  s4 a1:m/e a1:m/e a1:m/e a1:m/e a1:m/e a1:m/e
   d:m a:m/e a:m/e g2. c4 c1 e a:m1 b:m c2 a:m/e a1:m/e a:m
 }
 
